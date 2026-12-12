@@ -24,7 +24,6 @@ Explanation: We perform the following operations on nums:
 - Replace the number 6 with 1. nums becomes [3,2,7,1].
 We return the final array [3,2,7,1].
 ```
-**Constraints:**
 
 **Constraints:**
 
